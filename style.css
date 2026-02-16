@@ -1,1 +1,64 @@
-/* Add styles here */
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+#generate {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    transition: background-color 0.3s;
+}
+
+#generate:hover {
+    background-color: #0056b3;
+}
+
+.numbers-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.number {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #f8c146; /* Default color */
+}
+
+/* Color ranges for the lottery balls */
+.color-1 { background-color: #f8c146; } /* 1-10 */
+.color-2 { background-color: #4caf50; } /* 11-20 */
+.color-3 { background-color: #f44336; } /* 21-30 */
+.color-4 { background-color: #2196f3; } /* 31-40 */
+.color-5 { background-color: #9c27b0; } /* 41-45 */
