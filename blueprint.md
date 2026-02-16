@@ -1,4 +1,3 @@
-
 # Lotto Number Generator
 
 ## Overview
@@ -10,6 +9,10 @@ This is a simple web application that generates and displays random lottery numb
 *   **Lottery Number Generation:** Generates 6 unique random numbers between 1 and 45.
 *   **Modern UI:** A clean and modern user interface with a button to generate numbers and a display for the generated numbers.
 *   **Responsive Design:** The layout is responsive and works on different screen sizes.
+
+## Deployment
+
+The project code has been pushed to the following GitHub repository: [https://github.com/bertice577-pixel/bertice1st.git](https://github.com/bertice577-pixel/bertice1st.git)
 
 ## Current Plan
 
